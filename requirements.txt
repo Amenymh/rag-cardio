@@ -1,0 +1,10 @@
+llama-index
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+chromadb
+sentence-transformers
+langchain
+fastapi
+uvicorn
+streamlit
+python-dotenv

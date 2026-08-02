@@ -1,0 +1,903 @@
+
+================================================================================
+CHUNK 1 — Source: acs_2023.pdf
+Longueur: 1867 caractères
+================================================================================
+2023 ESC Guidelines for the management 
+of acute coronary syndromes
+Developed by the task force on the management of acute coronary 
+syndromes of the European Society of Cardiology (ESC)
+Authors/Task Force Members: Robert A. Byrne  *†, (Chairperson) (Ireland), 
+Xavier Rossello  
+‡, (Task Force Co-ordinator) (Spain), J.J. Coughlan  
+‡, 
+(Task Force Co-ordinator) (Ireland), Emanuele Barbato  
+(Italy), Colin Berry  
+(United Kingdom), Alaide Chieffo  
+(Italy), Marc J. Claeys  
+(Belgium), 
+Gheorghe-Andrei Dan  
+(Romania), Marc R. Dweck  
+(United Kingdom), 
+Mary Galbraith  
+(United Kingdom), Martine Gilard (France), 
+Lynne Hinterbuchner  
+(Austria), Ewa A. Jankowska  
+(Poland), Peter Jüni 
+(United Kingdom), Takeshi Kimura (Japan), Vijay Kunadian  
+(United Kingdom), 
+Margret Leosdottir  
+(Sweden), Roberto Lorusso  
+(Netherlands), 
+Roberto F.E. Pedretti  
+(Italy), Angelos G. Rigopoulos  
+(Greece), 
+Maria Rubini Gimenez  
+(Germany), Holger Thiele (Germany),  
+Pascal Vranckx (Belgium), Sven Wassmann (Germany), Nanette Kass Wenger 
+(United States of America), Borja Ibanez  *†, (Chairperson) (Spain), and ESC 
+Scientific Document Group
+* Corresponding authors: Robert A. Byrne, Department of Cardiology and Cardiovascular Research Institute (CVRI) Dublin, Mater Private Network, Dublin, Ireland, and School of Pharmacy 
+and Biomolecular Sciences, RCSI University of Medicine and Health Sciences, Dublin, Ireland. Tel: +353-1-2483190, E-mail: robertabyrne@rcsi.ie; and Borja Ibanez, Clinical Research 
+Department, Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), Madrid, Spain, and Cardiology Department, IIS-Fundación Jiménez Díaz University Hospital, Madrid, 
+Spain, CIBERCV, ISCIII, Madrid, Spain. Tel: +3491 4531200, E-mail: bibanez@cnic.es
+† The two Chairpersons contributed equally to the document and are joint corresponding authors.
+
+
+================================================================================
+CHUNK 2 — Source: acs_2023.pdf
+Longueur: 144 caractères
+================================================================================
+‡ The two Task Force Co-ordinators contributed equally to the document.
+Author/Task Force Member affiliations are listed in author information.
+
+
+================================================================================
+CHUNK 3 — Source: acs_2023.pdf
+Longueur: 3467 caractères
+================================================================================
+ESC Clinical Practice Guidelines (CPG) Committee: listed in the Appendix.
+ESC subspecialty communities having participated in the development of this document:
+Associations: Association of Cardiovascular Nursing & Allied Professions (ACNAP), Association for Acute CardioVascular Care (ACVC), European Association of Cardiovascular Imaging 
+(EACVI), European Association of Preventive Cardiology (EAPC), European Association of Percutaneous Cardiovascular Interventions (EAPCI), European Heart Rhythm Association (EHRA), 
+and Heart Failure Association (HFA).
+Working Groups: Cardiovascular Pharmacotherapy, Cardiovascular Surgery, E-Cardiology, Myocardial and Pericardial Diseases, Thrombosis.
+Patient Forum  
+The content of these European Society of Cardiology (ESC) Guidelines has been published for personal and educational use only. No commercial use is authorized. No part of the ESC 
+Guidelines may be translated or reproduced in any form without written permission from the ESC. Permission can be obtained upon submission of a written request to Oxford 
+University Press, the publisher of the European Heart Journal, and the party authorized to handle such permissions on behalf of the ESC (journals.permissions@oup.com).
+Disclaimer. The ESC Guidelines represent the views of the ESC and were produced after careful consideration of the scientific and medical knowledge and the evidence available at the time 
+of their publication. The ESC is not responsible in the event of any contradiction, discrepancy, and/or ambiguity between the ESC Guidelines and any other official recommendations or 
+guidelines issued by the relevant public health authorities, in particular in relation to good use of healthcare or therapeutic strategies. Health professionals are encouraged to take the 
+ESC Guidelines fully into account when exercising their clinical judgment, as well as in the determination and the implementation of preventive, diagnostic or therapeutic medical strategies; 
+however, the ESC Guidelines do not override, in any way whatsoever, the individual responsibility of health professionals to make appropriate and accurate decisions in consideration of each 
+patient’s health condition and in consultation with that patient and, where appropriate and/or necessary, the patient’s caregiver. Nor do the ESC Guidelines exempt health professionals from 
+taking into full and careful consideration the relevant official updated recommendations or guidelines issued by the competent public health authorities, in order to manage each patient’s case 
+in light of the scientifically accepted data pursuant to their respective ethical and professional obligations. It is also the health professional’s responsibility to verify the applicable rules and 
+regulations relating to drugs and medical devices at the time of prescription.
+This article is co-published with permission in European Heart Journal and European Heart Journal - Acute Cardiovascular Care. All rights reserved. © The European Society of Cardiology 
+2023. The articles are identical except for stylistic differences in keeping with each journal’s style. Either citation can be used when citing this article. For permissions, please e-mail: 
+journals.permissions@oup.com
+European Heart Journal (2023) 44, 3720–3826 
+https://doi.org/10.1093/eurheartj/ehad191
+ESC GUIDELINES
+Downloaded from https://academic.oup.com/eurheartj/article/44/38/3720/7243210 by Universite de Liege user on 18 March 2025
+
+
+================================================================================
+CHUNK 4 — Source: acs_2023.pdf
+Longueur: 1962 caractères
+================================================================================
+Document Reviewers: Sigrun Halvorsen, (Clinical Practice Guidelines Review Co-ordinator) (Norway), 
+Stefan James, (Clinical Practice Guidelines Review Co-ordinator) (Sweden), Magdy Abdelhamid (Egypt), 
+Victor Aboyans (France), Nina Ajmone Marsan (Netherlands), Sotiris Antoniou (United Kingdom), 
+Riccardo Asteggiano (Italy), Maria Bäck (Sweden), Davide Capodanno (Italy), Ruben Casado-Arroyo (Belgium), 
+Salvatore Cassese (Germany), Jelena Čelutkienė (Lithuania), Maja Cikes (Croatia), Jean-Philippe Collet (France), 
+Gregory Ducrocq (France), Volkmar Falk (Germany), Laurent Fauchier (France), Tobias Geisler (Germany), Diana 
+A. Gorog (United Kingdom), Lene Holmvang (Denmark), Tiny Jaarsma (Sweden), Hywel Wynne Jones (United 
+Kingdom), Lars Køber (Denmark), Konstantinos C. Koskinas (Switzerland), Dipak Kotecha (United Kingdom), 
+Konstantin A. Krychtiuk (Austria), Ulf Landmesser (Germany), George Lazaros (Greece), Basil S. Lewis (Israel), 
+Bertil Lindahl (Sweden), Ales Linhart (Czech Republic), Maja-Lisa Løchen (Norway), Mamas A. Mamas (United 
+Kingdom), John William McEvoy (Ireland), Borislava Mihaylova (United Kingdom), Richard Mindham (United 
+Kingdom), Christian Mueller (Switzerland), Lis Neubeck (United Kingdom), Josef Niebauer (Austria), Jens 
+Cosedis Nielsen (Denmark), Alexander Niessner (Austria), Valeria Paradies (Netherlands), Agnes A. Pasquet 
+(Belgium), Steffen E. Petersen (United Kingdom), Eva Prescott (Denmark), Amina Rakisheva (Kazakhstan), 
+Bianca Rocca (Italy), Giuseppe M.C. Rosano (Italy), Leyla Elif Sade (United States of America / Türkiye), 
+François Schiele (France), Jolanta M. Siller-Matula (Austria), Christian Sticherling (Switzerland), Robert F. Storey 
+(United Kingdom), Matthias Thielmann (Germany), Christiaan Vrints (Belgium), Stephan Windecker 
+(Switzerland), Rune Wiseth (Norway), and Adam Witkowski (Poland)
+All experts involved in the development of these guidelines have submitted declarations of interest. 
+
+================================================================================
+CHUNK 5 — Source: acs_2023.pdf
+Longueur: 3147 caractères
+================================================================================
+These have 
+been compiled in a report and simultaneously published in a supplementary document to the guidelines. The 
+report is also available on the ESC website www.escardio.org/Guidelines
+See the European Heart Journal online for supplementary documents that include background information and 
+evidence tables.
+Keywords 
+Guidelines • Acute cardiac care • Acute coronary syndrome • Antithrombotic therapy • Fibrinolysis • High- 
+sensitivity troponin • Invasive strategy • MINOCA • Myocardial infarction • Non-ST-elevation myocardial infarction 
+• Patient-centred care • Percutaneous coronary intervention • Recommendations • Reperfusion therapy • 
+Revascularization • Secondary prevention • ST-segment elevation myocardial infarction • Unstable angina
+Table of contents
+1. Preamble .............................................................................................................. 3727
+2. Introduction ....................................................................................................... 3728
+2.1. Definitions | Acute coronary syndromes and myocardial 
+infarction .............................................................................................................
+3730
+2.2. Epidemiology of acute coronary syndromes ..............................
+3732
+2.3. Number and breakdown of classes of recommendations ...
+3732
+2.4. What is new .............................................................................................
+3733
+3. Triage and diagnosis ........................................................................................ 3735
+3.1. Clinical presentation and physical examination .........................
+3735
+3.1.1. Clinical presentation ...................................................................... 3735
+3.1.2. History taking and physical examination .............................. 3737
+3.2. Diagnostic tools | Electrocardiogram ............................................
+3737
+3.2.1. Acute coronary syndrome with persistent ST-segment 
+elevation (suspected ST-elevation myocardial infarction) ......... 3738
+3.2.2. Acute coronary syndrome without persistent ST- 
+segment elevation (non-ST elevation acute coronary 
+syndrome) ...................................................................................................... 3738
+3.3. Diagnostic tools | Biomarkers ...........................................................
+3739
+3.3.1. High-sensitivity cardiac troponins ............................................ 3739
+3.3.2. Central laboratory vs. point of care ....................................... 3739
+3.3.3. Confounders of cardiac troponin concentration ............. 3739
+3.3.4. Rapid ‘rule-in’ and ‘rule-out’ algorithms ................................ 3739
+3.3.4.1. European Society of Cardiology 0 h/1 h and 0 h/2 h 
+algorithms ..................................................................................................
+3740
+3.3.4.1.1. Rule-out .............................................................................
+3740
+3.3.4.1.2. Rule-in ................................................................................
+3740
+3.3.4.1.3. 
+
+================================================================================
+CHUNK 6 — Source: acs_2023.pdf
+Longueur: 1579 caractères
+================================================================================
+Observe .............................................................................
+3740
+3.3.4.2. Practical guidance on how to implement the 
+European Society of Cardiology 0 h/1 h algorithm .................
+3742
+3.3.5. Other biomarkers .......................................................................... 3742
+3.4. Diagnostic tools | Non-invasive imaging .......................................
+3742
+3.4.1. Echocardiography ........................................................................... 3742
+3.4.2. Computed tomography ............................................................... 3742
+3.4.3. Cardiac magnetic resonance imaging with or without 
+stress testing ................................................................................................. 3742
+3.5. Differential diagnosis for acute chest pain ..................................
+3743
+4. Initial measures for patients presenting with suspected acute 
+coronary syndrome | Initial treatment ........................................................ 3743
+4.1. Pre-hospital logistics of care ..............................................................
+3743
+4.1.1. Time to treatment ......................................................................... 3743
+ESC Guidelines                                                                                                                                                                                          3721
+Downloaded from https://academic.oup.com/eurheartj/article/44/38/3720/7243210 by Universite de Liege user on 18 March 2025
+
+
+================================================================================
+CHUNK 7 — Source: acs_2023.pdf
+Longueur: 567 caractères
+================================================================================
+4.1.2. Healthcare systems and system delays .................................. 3743
+4.1.3. Emergency medical services ....................................................... 3743
+4.1.4. General practitioners .................................................................... 3744
+4.1.5. Organization of ST-elevation myocardial infarction 
+treatment in networks .............................................................................. 3744
+4.2. Emergency care .......................................................................................
+3744
+4.2.1. 
+
+================================================================================
+CHUNK 8 — Source: acs_2023.pdf
+Longueur: 1458 caractères
+================================================================================
+Initial diagnosis and monitoring ................................................ 3744
+4.2.2. Acute pharmacotherapy .............................................................. 3744
+4.2.2.1. Oxygen .......................................................................................
+3744
+4.2.2.2. Nitrates ......................................................................................
+3744
+4.2.2.3. Pain relief ...................................................................................
+3744
+4.2.2.4. Intravenous beta-blockers ..................................................
+3744
+5. Acute-phase management of patients with acute coronary 
+syndrome .................................................................................................................. 3745
+5.1. Selection of invasive strategy and reperfusion therapy .........
+3745
+5.2. Acute coronary syndrome managed with invasive strategy
+3745
+5.2.1. Primary percutaneous coronary intervention strategy for 
+ST-elevation myocardial infarction ...................................................... 3745
+5.2.1.1. Invasive strategy in ST-elevation myocardial infarction 
+late presenters .........................................................................................
+3747
+5.2.2. Immediate invasive strategy for non-ST elevation acute 
+coronary syndrome .................................................................................... 3747
+5.2.3. Routine vs. 
+
+================================================================================
+CHUNK 9 — Source: acs_2023.pdf
+Longueur: 79 caractères
+================================================================================
+selective invasive strategy .................................... 3747
+5.2.3.1. 
+
+================================================================================
+CHUNK 10 — Source: acs_2023.pdf
+Longueur: 5136 caractères
+================================================================================
+Early vs. delayed invasive strategy for non-ST 
+elevation acute coronary syndrome ..............................................
+3747
+5.2.4. Summary of invasive strategies for patients with non-ST 
+elevation acute coronary syndrome ................................................... 3747
+5.3. Fibrinolysis and pharmaco-invasive strategy in patients with 
+ST-elevation myocardial infarction ..........................................................
+3749
+5.3.1. Benefit and indication of fibrinolysis ....................................... 3749
+5.3.1.1. Pre-hospital fibrinolysis ........................................................
+3749
+5.3.1.2. Angiography and percutaneous coronary 
+intervention after fibrinolysis (pharmaco-invasive strategy)
+3749
+5.3.1.2.1. Comparison of fibrinolytic agents ..........................
+3749
+5.3.1.2.2. Hazards of fibrinolysis and contraindications ....
+3749
+5.4. Patients not undergoing reperfusion .............................................
+3749
+5.4.1. Patients who are not candidates for invasive coronary 
+angiography .................................................................................................... 3749
+5.4.2. Patients with coronary artery disease not amenable to 
+revascularization .......................................................................................... 3749
+6. Antithrombotic therapy ................................................................................ 3750
+6.1. Antiplatelet therapy in the acute phase .......................................
+3752
+6.1.1. Oral antiplatelet therapy ............................................................. 3752
+6.1.2. Timing of loading dose of oral antiplatelet therapy ......... 3753
+6.1.2.1. Pre-treatment in patients with suspected ST- 
+elevation myocardial infarction ........................................................
+3753
+6.1.2.2. Pre-treatment in patients with non-ST-elevation 
+acute coronary syndrome ..................................................................
+3753
+6.1.2.3. Summary of pre-treatment strategies ...........................
+3753
+6.1.3. Intravenous antiplatelet drugs ................................................... 3753
+6.2. Anticoagulant treatment in the acute phase ..............................
+3754
+6.2.1. Anticoagulation in patients with ST-elevation myocardial 
+infarction undergoing primary percutaneous coronary 
+intervention ................................................................................................... 3754
+6.2.2. Anticoagulation in patients with non-ST-elevation acute 
+coronary syndrome undergoing angiography and percutaneous 
+coronary intervention if indicated ....................................................... 3754
+6.3. Maintenance antithrombotic therapy after revascularization
+3755
+6.3.1. Shortening dual antiplatelet therapy ....................................... 3756
+6.3.2. De-escalation from potent P2Y12 inhibitor to 
+clopidogrel ..................................................................................................... 3756
+6.3.3. Summary of alternative antiplatelet strategies to reduce 
+bleeding risk in the first 12 months after acute coronary 
+syndrome ........................................................................................................ 3757
+6.4. Long-term treatment ............................................................................
+3759
+6.4.1. Prolonging antithrombotic therapy beyond 12 months
+3759
+6.5. Antiplatelet therapy in patients requiring oral 
+anticoagulation .................................................................................................
+3760
+6.5.1. Acute coronary syndrome patients requiring 
+anticoagulation ............................................................................................. 3760
+6.5.2. Patients requiring vitamin K antagonists or undergoing 
+coronary artery bypass surgery ............................................................ 3762
+6.6. Antithrombotic therapy as an adjunct to fibrinolysis .............
+3762
+6.7. Antithrombotic therapy in patients not undergoing 
+reperfusion .........................................................................................................
+3762
+7. Acute coronary syndrome with unstable presentation .................. 3762
+7.1. Out-of-hospital cardiac arrest in acute coronary syndrome
+3763
+7.1.1. Systems of care ................................................................................ 3763
+7.2. Cardiogenic shock complicating acute coronary syndrome
+3763
+8. Management of acute coronary syndrome during hospitalization
+3764
+8.1. Coronary care unit/intensive cardiac care unit .........................
+3764
+8.1.1. Monitoring ......................................................................................... 3764
+8.1.2. Ambulation ........................................................................................ 3764
+8.1.3. Length of stay in the intensive cardiac care unit ............... 3765
+8.2. In-hospital care ........................................................................................
+3765
+8.2.1. 
+
+================================================================================
+CHUNK 11 — Source: acs_2023.pdf
+Longueur: 2582 caractères
+================================================================================
+Length of hospital stay ................................................................. 3765
+8.2.2. Risk assessment ............................................................................... 3765
+8.2.2.1. Clinical risk assessment ........................................................
+3765
+8.2.2.2. Imaging risk assessment .......................................................
+3765
+8.2.2.3. Biomarkers for risk assessment .......................................
+3765
+8.2.2.4. Bleeding risk assessment .....................................................
+3765
+8.2.2.5. Integrating ischaemic and bleeding risks .......................
+3765
+9. Technical aspects of invasive strategies .................................................. 3766
+9.1. Percutaneous coronary intervention .............................................
+3766
+9.1.1. Vascular access ................................................................................ 3766
+9.1.2. Intravascular imaging/physiology of the infarct-related 
+artery ................................................................................................................ 3766
+9.1.2.1. Intravascular imaging .............................................................
+3766
+9.1.2.2. Intravascular physiology .......................................................
+3767
+9.1.3. Timing of revascularization with percutaneous coronary 
+intervention ................................................................................................... 3767
+9.1.4. Balloons and stents ........................................................................ 3768
+9.1.5. Embolic protection and microvascular salvage strategies
+3768
+9.1.5.1. Thrombus aspiration ............................................................
+3768
+9.1.5.2. Interventions to protect the microcirculation ..........
+3768
+9.2. Coronary artery bypass grafting ......................................................
+3768
+9.2.1. Indication and timing of coronary artery bypass grafting in 
+acute coronary syndrome patients ..................................................... 3768
+9.2.2. Technical considerations specific to acute coronary 
+syndrome patients ...................................................................................... 3768
+9.3. Spontaneous coronary artery dissection .....................................
+3768
+9.3.1. Intravascular imaging ..................................................................... 3769
+9.3.2. Revascularization ............................................................................. 3769
+10. 
+
+================================================================================
+CHUNK 12 — Source: acs_2023.pdf
+Longueur: 553 caractères
+================================================================================
+Management of patients with multivessel disease ........................... 3769
+10.1. Management of multivessel disease in acute coronary 
+syndrome complicated by cardiogenic shock .....................................
+3769
+3722                                                                                                                                                                                         
+ESC Guidelines
+Downloaded from https://academic.oup.com/eurheartj/article/44/38/3720/7243210 by Universite de Liege user on 18 March 2025
+
+
+================================================================================
+CHUNK 13 — Source: acs_2023.pdf
+Longueur: 564 caractères
+================================================================================
+10.2. Patients with multivessel coronary artery disease 
+undergoing primary percutaneous coronary intervention ............
+3770
+10.3. Timing of non-infarct-related artery revascularization in 
+acute coronary syndrome ...........................................................................
+3771
+10.3.1. Patients presenting with ST-elevation myocardial 
+infarction and multivessel coronary artery disease ...................... 3771
+10.3.2. Patients presenting with non-ST-elevation acute 
+coronary syndrome and multivessel coronary artery disease . 3771
+10.4. 
+
+================================================================================
+CHUNK 14 — Source: acs_2023.pdf
+Longueur: 1903 caractères
+================================================================================
+Evaluation of non-infarct-related artery stenosis severity 
+(angiography vs. physiology) .......................................................................
+3771
+10.5. Hybrid revascularization ...................................................................
+3772
+11. Myocardial infarction with non-obstructive coronary arteries . 3772
+12. Special situations ............................................................................................ 3775
+12.1. Type 2 myocardial infarction and acute myocardial injury
+3775
+12.2. Complications .......................................................................................
+3775
+12.2.1. Heart failure ................................................................................... 3775
+12.2.2. Mechanical complications ......................................................... 3776
+12.2.3. Left ventricular thrombus ......................................................... 3776
+12.2.4. Post-acute coronary syndrome pericarditis ..................... 3776
+12.2.5. Arrhythmias .................................................................................... 3776
+12.2.5.1. Atrial fibrillation ....................................................................
+3776
+12.2.5.2. Ventricular arrhythmias ....................................................
+3777
+12.2.6. Bleeding ............................................................................................ 3777
+12.2.6.1. Management of bleeding ..................................................
+3777
+12.3. Comorbid conditions .........................................................................
+3778
+12.3.1. Patients at high bleeding risk and with blood disorders 
+(anaemia and thrombocytopaenia) ..................................................... 3778
+12.3.2. Chronic kidney disease .............................................................. 3779
+12.3.3. 
+
+================================================================================
+CHUNK 15 — Source: acs_2023.pdf
+Longueur: 3207 caractères
+================================================================================
+Diabetes mellitus .......................................................................... 3779
+12.3.4. Older adults with frailty and multimorbidity ................... 3779
+12.3.4.1. The older person .................................................................
+3779
+12.3.4.2. Frailty and multimorbidity ................................................
+3779
+12.3.5. Pregnancy ........................................................................................ 3780
+12.3.6. Drug abuse ...................................................................................... 3780
+12.3.7. Patients with cancer .................................................................... 3780
+12.3.8. Coronavirus disease (COVID-19) ........................................ 3780
+13. Long-term treatment ................................................................................... 3781
+13.1. Cardiac rehabilitation .........................................................................
+3783
+13.1.1. Comprehensive cardiac rehabilitation ................................. 3783
+13.1.2. Digital health .................................................................................. 3783
+13.1.3. Adherence and persistence ..................................................... 3783
+13.2. Lifestyle management .........................................................................
+3783
+13.2.1. Tobacco ........................................................................................... 3783
+13.2.2. Nutrition and alcohol ................................................................. 3783
+13.2.3. Physical activity and exercise .................................................. 3784
+13.2.4. Psychological considerations ................................................... 3784
+13.2.5. Resumption of activities ............................................................ 3784
+13.3. Pharmacological treatment ..............................................................
+3784
+13.3.1. Antithrombotic therapy ............................................................ 3784
+13.3.2. Lipid-lowering therapy ............................................................... 3784
+13.3.3. Beta-blockers ................................................................................. 3785
+13.3.4. Nitrates and calcium channel blockers ............................... 3786
+13.3.5. Renin–angiotensin–aldosterone system inhibitors ......... 3786
+13.3.6. Medications for diabetes ........................................................... 3786
+13.3.6.1. Sodium–glucose co-transporter 2 inhibitors ...........
+3786
+13.3.6.2. Glucagon-like peptide-1 receptor agonists ..............
+3787
+13.3.7. Proton pump inhibitors ............................................................. 3787
+13.3.8. Vaccination ...................................................................................... 3787
+13.3.9. Anti-inflammatory drugs ........................................................... 3787
+13.3.10. Hormone replacement therapy .......................................... 3787
+14. Patient perspectives ..................................................................................... 3788
+14.1. 
+
+================================================================================
+CHUNK 16 — Source: acs_2023.pdf
+Longueur: 1767 caractères
+================================================================================
+Patient-centred care ...........................................................................
+3788
+14.2. Shared decision-making .....................................................................
+3789
+14.3. Informed consent ................................................................................
+3789
+14.4. Research participation and consent in the acute setting ....
+3790
+14.5. Patient satisfaction and expectations ..........................................
+3790
+14.6. Patient-reported outcome measures and patient-reported 
+experience measures .....................................................................................
+3791
+14.7. Preparation for discharge .................................................................
+3791
+15. Key messages .................................................................................................. 3791
+16. Gaps in evidence ............................................................................................ 3793
+17. Sex differences ............................................................................................... 3795
+18. ‘What to do’ and ‘What not to do’ messages from the 
+Guidelines ................................................................................................................. 3796
+19. Quality indicators .......................................................................................... 3801
+20. Supplementary data ...................................................................................... 3801
+21. Data availability statement ......................................................................... 3801
+22. Author information ...................................................................................... 3801
+23. 
+
+================================================================================
+CHUNK 17 — Source: acs_2023.pdf
+Longueur: 3193 caractères
+================================================================================
+Appendix ........................................................................................................... 3801
+24. References ........................................................................................................ 3802
+Tables of Recommendations
+Recommendation Table 1 — Recommendations for clinical and 
+diagnostic tools for patients with suspected acute coronary 
+syndrome .................................................................................................................. 3738
+Recommendation Table 2 — Recommendations for non-invasive 
+imaging in the initial assessment of patients with suspected acute 
+coronary syndrome .............................................................................................. 3742
+Recommendation Table 3 — Recommendations for the initial 
+management of patients with acute coronary syndrome ................... 3745
+Recommendation Table 4 — Recommendations for reperfusion 
+therapy and timing of invasive strategy ....................................................... 3750
+Recommendation Table 5 — Recommendations for antiplatelet and 
+anticoagulant therapy in acute coronary syndrome .............................. 3758
+Recommendation Table 6 — Recommendations for  
+alternative antithrombotic therapy regimens ........................................... 3759
+Recommendation Table 7 — Recommendations for fibrinolytic 
+therapy ....................................................................................................................... 3762
+Recommendation Table 8 — Recommendations for cardiac arrest 
+and out-of-hospital cardiac arrest ................................................................. 3763
+Recommendation Table 9 — Recommendations for cardiogenic 
+shock .......................................................................................................................... 3764
+Recommendation Table 10 — Recommendations for in-hospital 
+management ............................................................................................................ 3766
+Recommendation Table 11 — Recommendations for technical 
+aspects of invasive strategies ............................................................................ 3769
+Recommendation Table 12 — Recommendations for management 
+of patients with multivessel disease .............................................................. 3772
+Recommendation Table 13 — Recommendations for myocardial 
+infarction with non-obstructive coronary arteries ................................. 3775
+Recommendation Table 14 — Recommendations for acute 
+coronary syndrome complications ................................................................ 3777
+Recommendation Table 15 — Recommendations for acute 
+coronary syndrome comorbid conditions ................................................. 3781
+ESC Guidelines                                                                                                                                                                                          3723
+Downloaded from https://academic.oup.com/eurheartj/article/44/38/3720/7243210 by Universite de Liege user on 18 March 2025
+
+
+================================================================================
+CHUNK 18 — Source: acs_2023.pdf
+Longueur: 6060 caractères
+================================================================================
+Recommendation Table 16 — Recommendations for long-term 
+management ............................................................................................................ 3787
+Recommendation Table 17 — Recommendations for patient 
+perspectives in acute coronary syndrome care ....................................... 3791
+List of tables
+Table 1 Classes of recommendations .......................................................... 3728
+Table 2 Levels of evidence ................................................................................ 3728
+Table 3 Definitions of terms related to invasive strategy and 
+reperfusion therapy commonly used in this document ....................... 3731
+Table 4 New recommendations .................................................................... 3733
+Table 5 Revised recommendations ............................................................... 3734
+Table 6 Dose regimen of antiplatelet and anticoagulant drugs in 
+acute coronary syndrome patients ............................................................... 3751
+Table 7 Suggested strategies to reduce bleeding risk related to 
+percutaneous coronary intervention ............................................................ 3760
+Table 8 Gaps in evidence .................................................................................. 3793
+Table 9 ‘What to do’ and ‘What not to do’ ............................................. 3796
+List of figures
+Figure 1 Central illustration .............................................................................. 3729
+Figure 2 The spectrum of clinical presentations, electrocardiographic 
+findings, and high-sensitivity cardiac troponin levels in patients with 
+acute coronary syndrome ................................................................................. 3730
+Figure 3 Classification of patients presenting with suspected acute 
+coronary syndrome: from a working to a final diagnosis .................... 3732
+Figure 4 An overview of the initial triage, management and 
+investigation of patients who present with signs and symptoms 
+potentially consistent with acute coronary syndrome ......................... 3736
+Figure 5 The A.C.S. assessment for the initial evaluation of patients 
+with suspected acute coronary syndrome ................................................. 3737
+Figure 6 The 0 h/1 h or 0 h/2 h rule-out and rule-in algorithms using 
+high-sensitivity cardiac troponin assays in patients presenting to the 
+emergency department with suspected NSTEMI and without an 
+indication for immediate invasive angiography ......................................... 3741
+Figure 7 Modes of presentation and pathways to invasive 
+management and myocardial revascularization in patients presenting 
+with STEMI .............................................................................................................. 3746
+Figure 8 Selection of invasive strategy and reperfusion therapy in 
+patients presenting with NSTE-ACS ............................................................ 3748
+Figure 9 Antithrombotic treatments in acute coronary syndrome: 
+pharmacological targets ...................................................................................... 3752
+Figure 10 Recommended default antithrombotic therapy regimens 
+in acute coronary syndrome patients without an indication for oral 
+anticoagulation ....................................................................................................... 3755
+Figure 11 Alternative antiplatelet strategies to reduce bleeding risk in 
+the first 12 months after an ACS .................................................................. 3757
+Figure 12 Antithrombotic regimens in patients with acute coronary 
+syndrome and an indication for oral anticoagulation ................................
+3761
+Figure 13 A practical algorithm to guide intravascular imaging in 
+acute coronary syndrome patients ............................................................... 3767
+Figure 14 Algorithm for the management of acute coronary 
+syndrome patients with multivessel coronary artery disease ............ 3770
+Figure 15 Underlying causes for patients with a working diagnosis of 
+myocardial infarction with non-obstructive coronary arteries ......... 3773
+Figure 16 Evaluation of patients with a working diagnosis of 
+MINOCA .................................................................................................................. 3774
+Figure 17 Long-term management after acute coronary syndrome
+3782
+Figure 18 Lipid-lowering therapy in ACS patients .................................. 3785
+Figure 19 A person-centred approach to the ACS journey .............. 3789
+Figure 20 Acute coronary syndrome patient expectations ................ 3790
+Abbreviations and acronyms
+AβYSS
+Beta Blocker Interruption After 
+Uncomplicated Myocardial Infarction
+ACCOAST
+A Comparison of Prasugrel at the Time of 
+Percutaneous Coronary Intervention or as 
+Pretreatment at the Time of Diagnosis in 
+Patients with Non-ST Elevation Myocardial 
+Infarction
+ACE
+Angiotensin-converting enzyme
+ACS
+Acute coronary syndrome
+AF
+Atrial fibrillation
+AFIRE
+Atrial Fibrillation and Ischemic Events With 
+Rivaroxaban in Patients With Stable Coronary 
+Artery Disease
+AMI
+Acute myocardial infarction
+ARB
+Angiotensin receptor blocker
+ARC-HBR
+Academic Research Consortium for High 
+Bleeding Risk
+ARNI
+Angiotensin receptor/neprilysin inhibitor
+ASCVD
+Atherosclerotic cardiovascular disease
+ASSENT 3
+ASsessment of the Safety and Efficacy of a New 
+Thrombolytic 3
+ATLANTIC
+Administration of Ticagrelor in the Cath Lab or 
+in the Ambulance for New ST Elevation 
+Myocardial Infarction to Open the Coronary 
+Artery
+AUGUSTUS
+An Open-Label, 2 × 2 Factorial, Randomized 
+Controlled, Clinical Trial to Evaluate the Safety 
+of Apixaban Versus Vitamin K Antagonist and 
+Aspirin Versus Aspirin Placebo in Patients With 
+Atrial Fibrillation and Acute Coronary 
+Syndrome or Percutaneous Coronary 
+Intervention
+AV
+Atrioventricular
+BARC
+Bleeding Academic Research Consortium
+b.i.d.
+
+
+================================================================================
+CHUNK 19 — Source: acs_2023.pdf
+Longueur: 920 caractères
+================================================================================
+Bis in die (twice a day)
+BBB
+Bundle branch block
+BEACON
+Better Evaluation of Acute Chest Pain with 
+Coronary Computed Tomography Angiography
+BETAMI
+BEtablocker Treatment After Acute 
+Myocardial Infarction in Patients Without 
+Reduced Left Ventricular Systolic Function
+BMS
+Bare metal stent
+BNP
+Brain natriuretic peptide
+CABG
+Coronary artery bypass grafting
+CAD
+Coronary artery disease
+CAPITAL-RCT
+Carvedilol Post-Intervention Long-Term 
+Administration in Large-scale Randomized 
+Controlled Trial
+CAPRICORN
+CArvedilol Post-infaRct survIval COntRolled 
+evaluatioN
+CCS
+Chronic coronary syndrome
+3724                                                                                                                                                                                         
+ESC Guidelines
+Downloaded from https://academic.oup.com/eurheartj/article/44/38/3720/7243210 by Universite de Liege user on 18 March 2025
+
+
+================================================================================
+CHUNK 20 — Source: acs_2023.pdf
+Longueur: 4045 caractères
+================================================================================
+CCTA
+Coronary computed tomography angiography
+CCU
+Coronary care unit
+CHA2DS2-VASc
+Congestive heart failure, Hypertension, Age, 
+Diabetes, Stroke or TIA-Vascular disease
+CHAMPION PCI
+Cangrelor versus Standard Therapy to 
+Achieve Optimal Management of Platelet 
+Inhibition
+CHAMPION 
+PHOENIX
+A Clinical Trial Comparing Cangrelor to 
+Clopidogrel Standard Therapy in Subjects 
+Who Require Percutaneous Coronary 
+Intervention
+CHAMPION 
+PLATFORM
+Cangrelor Versus Standard Therapy to 
+Achieve Optimal Management of Platelet 
+Inhibition
+CKD
+Chronic kidney disease
+CMR
+Cardiac magnetic resonance
+CI
+Confidence interval
+COACT
+Coronary Angiography after Cardiac Arrest
+COLCOT
+Colchicine Cardiovascular Outcomes Trial
+COMFORTABLE- 
+AMI
+Comparison of Biolimus Eluted From an Erodible 
+Stent Coating With Bare Metal Stents in Acute 
+ST-Elevation Myocardial Infarction
+COMPARE-ACUTE
+Comparison Between FFR Guided 
+Revascularization Versus Conventional 
+Strategy in Acute STEMI Patients With MVD
+COMPASS
+Cardiovascular Outcomes for People Using 
+Anticoagulation Strategies
+COMPLETE
+Complete vs. Culprit-only Revascularization to 
+Treat Multivessel Disease After Early PCI for 
+STEMI
+COVID-19
+Coronavirus disease 2019
+CR
+Cardiac rehabilitation
+CRT
+Cardiac resynchronization therapy— 
+defibrillator/pacemaker
+CS
+Cardiogenic shock
+CT
+Computed tomography
+CV
+Cardiovascular
+CVD
+Cardiovascular disease
+CvLPRIT
+Complete versus Lesion-only Primary PCI Trial
+cTn
+Cardiac troponin
+CULPRIT-SHOCK
+Culprit Lesion Only PCI versus Multivessel PCI 
+in Cardiogenic Shock
+DANAMI-3– 
+PRIMULTI
+Third Danish Study of Optimal Acute 
+Treatment of Patients with ST-Segment 
+Elevation Myocardial Infarction—Primary PCI 
+in Multivessel Disease
+DANBLOCK
+Danish Trial of Beta Blocker Treatment After 
+Myocardial Infarction Without Reduced 
+Ejection Fraction
+DAPT
+Dual antiplatelet therapy
+DAT
+Dual antithrombotic therapy
+DCB
+Drug-coated balloon
+DES
+Drug-eluting stent(s)
+DM
+Diabetes mellitus
+ECG
+Electrocardiography/gram
+ECMO
+Extracorporeal membrane oxygenation
+eGFR
+Estimated glomerular filtration rate
+ED
+Emergency department
+EMS
+Emergency medical service(s)
+EPHESUS
+Eplerenone Post-AMI Heart failure Efficacy and 
+SUrvival Study
+ESC
+European Society of Cardiology
+EXAMINATION
+Everolimus-Eluting Stents Versus Bare-Metal 
+Stents in ST Segment Elevation Myocardial 
+Infarction
+ExTRACT-TIMI 25
+Enoxaparin and Thrombolysis Reperfusion for 
+Acute myocardial infarction Treatment 
+Thrombolysis In Myocardial Infarction—Study 25
+FAME
+Fractional Flow Reserve versus Angiography 
+for Multivessel Evaluation
+FAMOUS-NSTEMI
+Fractional flow reserve (FFR) versus 
+angiography in guiding management to 
+optimise outcomes in non-ST segment 
+elevation myocardial infarction
+FAST-MI
+French Registry of Acute ST-elevation and 
+non-ST-elevation Myocardial Infarction
+FFR
+Fractional flow reserve
+FLOWER-MI
+Flow Evaluation to Guide Revascularization in 
+Multivessel ST-Elevation Myocardial Infarction
+FMC
+First medical contact
+GLP-1RA
+Glucagon-like peptide-1 receptor agonist
+GP
+Glycoprotein
+GRACE
+Global Registry of Acute Coronary Events
+HBR
+High bleeding risk
+HCR
+Hybrid coronary revascularization
+HF
+Heart failure
+HFrEF
+Heart failure with reduced ejection fraction
+HOST-REDUCE-P­
+OLYTECH-ACS
+Harmonizing Optimal Strategy for Treatment 
+of Coronary Artery Diseases Trial— 
+Comparison of REDUCTION of PrasugrEl 
+Dose & POLYmer TECHnology in ACS 
+Patients
+HR
+Hazard ratio
+HR-QoL
+Health-related quality of life
+hs-cTn
+High-sensitivity cardiac troponin
+IABP
+Intra-aortic balloon counter pulsation/pumping
+IABP-SHOCK II
+Intraaortic Balloon Pump in Cardiogenic Shock II
+ICA
+Invasive coronary angiography
+ICCU
+Intensive cardiac care unit
+ICD
+Implantable cardioverter defibrillator
+ICU
+Intensive care unit
+IMPROVE-IT
+Improved Reduction of Outcomes: Vytorin 
+Efficacy International Trial
+INR
+International normalized ratio
+IRA
+Infarct-related artery
+ISAR-REACT 5
+Intracoronary stenting and Antithrombotic 
+regimen Rapid Early Action for Coronary 
+Treatment
+ISIS-4
+Fourth International Study of Infarct Survival
+i.v.
+
