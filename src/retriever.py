@@ -16,26 +16,29 @@ def load_index(persist_dir="data/chroma_db", collection_name="esc_cardio"):
     return index
 
 
-def search(query, top_k=5):
+def search(query, top_k=20):
     """
     Recherche les chunks les plus pertinents pour une question donnée.
+    top_k=20 par défaut, conformément au pipeline défini (avant reranking).
     """
     index = load_index()
     retriever = index.as_retriever(similarity_top_k=top_k)
 
     results = retriever.retrieve(query)
+    return results
 
-    print(f"Question : {query}\n")
-    print(f"Top {top_k} résultats :\n")
+
+def print_results(results):
+    """Affiche les résultats de manière lisible (pour debug/test)."""
+    print(f"Nombre de résultats : {len(results)}\n")
     for i, node in enumerate(results):
         print(f"--- Résultat {i+1} (score: {node.score:.3f}) ---")
-        print(f"Source : {node.metadata.get('source_file', 'inconnu')}")
-        print(f"Texte : {node.text[:400]}")
+        print(f"Source : {node.metadata.get('source_file', 'inconnu')} — page {node.metadata.get('page', '?')}")
+        print(f"Texte : {node.text[:200]}...")
         print()
-
-    return results
 
 
 if __name__ == "__main__":
     query = "What is the recommended treatment for ST-elevation myocardial infarction?"
-    search(query, top_k=5)
+    results = search(query, top_k=20)
+    print_results(results)
