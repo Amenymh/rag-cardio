@@ -11,7 +11,16 @@
   "hypertension_2024.pdf": {
     "chunks": 452
   },
-  "revascularization_2018.pdf.pdf": {
+  "ada_standards_of_care_2026.pdf": {
+    "chunks": 1519
+  },
+  "diabetes_distress_easd_2026.pdf": {
+    "chunks": 184
+  },
+  "dyslipidemia_lpa_2026.pdf": {
+    "chunks": 11
+  },
+  "revascularization_2018.pdf": {
     "chunks": 573
   }
 }
