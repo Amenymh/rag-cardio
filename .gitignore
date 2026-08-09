@@ -4,3 +4,6 @@ __pycache__/
 data/chroma_db/
 data/raw/*.pdf
 .env
+
+models/*.pt
+models/*.pkl
