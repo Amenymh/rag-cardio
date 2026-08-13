@@ -2,6 +2,7 @@ from langchain_core.prompts import PromptTemplate
 
 from ischemia_detector import predict_ischemia
 from reranker import search_and_rerank
+from llm_client import generate_response
 
 
 PROMPT_TEMPLATE = """You are a clinical decision-support assistant specialized in cardiology, based on official guidelines from ESC, ACC/AHA, EASD, and ADA.
@@ -29,6 +30,7 @@ def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
     2. Construction d'une question de recherche à partir du diagnostic
     3. Retrieval + Reranking dans la base de guidelines
     4. Assemblage du prompt final pour le LLM
+    5. Génération de la réponse finale via le LLM (Groq)
     """
     # 1. Diagnostic ECG
     diagnosis = predict_ischemia(ecg_signal)
@@ -65,8 +67,12 @@ def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
         context=context,
     )
 
+    # 6. Génère la réponse finale via le LLM
+    llm_response = generate_response(final_prompt)
+
     return {
         "prompt": final_prompt,
+        "response": llm_response,
         "diagnosis": diagnosis,
         "search_query": search_query,
         "sources": [
@@ -95,5 +101,7 @@ if __name__ == "__main__":
     print("\n=== SOURCES UTILISÉES ===")
     for src in result["sources"]:
         print(f"  - {src['document']} (page {src['page']}, score: {src['score']:.4f})")
-    print("\n=== PROMPT FINAL (pour le LLM) ===\n")
+    print("\n=== PROMPT FINAL (envoyé au LLM) ===\n")
     print(result["prompt"])
+    print("\n=== RÉPONSE DU LLM ===\n")
+    print(result["response"])
