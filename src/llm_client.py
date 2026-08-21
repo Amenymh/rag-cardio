@@ -10,8 +10,8 @@ load_dotenv()  # charge les variables depuis le fichier .env
 
 _client = None
 
-# Modèle utilisé — Llama 3 70B, un bon compromis qualité/vitesse sur Groq
-MODEL_NAME = "llama-3.3-70b-versatile"
+# Modèle utilisé — GPT-OSS 120B (disponible gratuitement sur Groq)
+MODEL_NAME = "openai/gpt-oss-120b"
 
 
 def get_client():

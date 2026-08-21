@@ -7,3 +7,5 @@ data/raw/*.pdf
 
 models/*.pt
 models/*.pkl
+
+data/test_ecg/
