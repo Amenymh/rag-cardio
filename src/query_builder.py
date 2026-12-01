@@ -5,29 +5,69 @@ from reranker import search_and_rerank
 from llm_client import generate_response
 
 
-PROMPT_TEMPLATE = """You are a clinical decision-support assistant specialized in cardiology, based on official guidelines from ESC, ACC/AHA, EASD, and ADA.
+# Partie commune à tous les cas
+PROMPT_TEMPLATE = """You are a clinical decision-support assistant specialized in cardiology, based on official guidelines from the European Society of Cardiology, the American College of Cardiology / American Heart Association, the European Association for the Study of Diabetes, and the American Diabetes Association.
 
 Use ONLY the context provided below to answer. If the information is not present in the context, clearly state "This information is not available in the provided documents." Always cite the source document and page for each piece of information used.
 
 ## Patient ECG Analysis
 - Prediction: {prediction}
 - Confidence: {confidence:.2%}
+- Note: this is an automated prediction, not a confirmed diagnosis.
 
 ## Relevant Clinical Guidelines (Context)
 {context}
 
 ## Question
-Based on the ECG analysis above, what is the recommended clinical management, according to the guidelines provided?
+{question}
+
+## Instructions for the answer
+{instructions}
 
 ## Answer
 """
 
 
+# Partie spécifique à chaque diagnostic
+SCENARIOS = {
+    # label == 1 : ischémie détectée
+    1: {
+        "search_query": "What is the recommended management and treatment for myocardial ischemia?",
+        "question": (
+            "The ECG analysis suggests myocardial ischemia. According to the guidelines provided, "
+            "what are the recommended diagnostic confirmation steps, the initial management, "
+            "and the treatment options?"
+        ),
+        "instructions": (
+            "1. Start with the diagnostic confirmation steps recommended before acting on the prediction.\n"
+            "2. Then describe the recommended management and treatment, in order of priority.\n"
+            "3. Give the class of recommendation and the level of evidence whenever they appear in the context.\n"
+            "4. Cite the source document and page for each point."
+        ),
+    },
+    # label == 0 : pas d'ischémie détectée
+    0: {
+        "search_query": "What is the recommended follow-up for a patient with no signs of ischemia on the ECG?",
+        "question": (
+            "The ECG analysis does not suggest myocardial ischemia. According to the guidelines provided, "
+            "what follow-up, further tests and risk-factor management are recommended, "
+            "particularly if clinical suspicion remains?"
+        ),
+        "instructions": (
+            "1. Explain that a non-ischemic ECG prediction does not exclude coronary disease.\n"
+            "2. Describe the recommended further tests if clinical suspicion remains.\n"
+            "3. Describe the recommended follow-up and risk-factor management.\n"
+            "4. Cite the source document and page for each point."
+        ),
+    },
+}
+
+
 def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
     """
     Pipeline complet du Query Builder :
-    1. Diagnostic à partir du signal ECG (modèle SVM+Transformer)
-    2. Construction d'une question de recherche à partir du diagnostic
+    1. Diagnostic à partir du signal ECG (modèle SVM + Transformer)
+    2. Choix du scénario (question de recherche, question et consignes) selon le diagnostic
     3. Retrieval + Reranking dans la base de guidelines
     4. Assemblage du prompt final pour le LLM
     5. Génération de la réponse finale via le LLM (Groq)
@@ -35,11 +75,9 @@ def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
     # 1. Diagnostic ECG
     diagnosis = predict_ischemia(ecg_signal)
 
-    # 2. Construction de la question de recherche à partir du diagnostic
-    if diagnosis["label"] == 1:
-        search_query = "What is the recommended management and treatment for myocardial ischemia?"
-    else:
-        search_query = "What is the recommended follow-up for a normal ECG with no signs of ischemia?"
+    # 2. Choix du scénario selon le diagnostic
+    scenario = SCENARIOS[1] if diagnosis["label"] == 1 else SCENARIOS[0]
+    search_query = scenario["search_query"]
 
     # 3. Retrieval + Reranking
     reranked_results = search_and_rerank(search_query, retrieve_k=retrieve_k, top_n=top_n)
@@ -50,14 +88,12 @@ def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
         source = node.metadata.get("source_file", "inconnu")
         page = node.metadata.get("page", "?")
         doc_name = node.metadata.get("document_full_name", source)
-        context_parts.append(
-            f"[Source {i+1}: {doc_name}, page {page}]\n{node.text}"
-        )
+        context_parts.append(f"[Source {i+1}: {doc_name}, page {page}]\n{node.text}")
     context = "\n\n".join(context_parts)
 
     # 5. Construction du prompt final
     prompt_template = PromptTemplate(
-        input_variables=["prediction", "confidence", "context"],
+        input_variables=["prediction", "confidence", "context", "question", "instructions"],
         template=PROMPT_TEMPLATE,
     )
 
@@ -65,9 +101,11 @@ def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
         prediction=diagnosis["label_text"],
         confidence=diagnosis["probability"],
         context=context,
+        question=scenario["question"],
+        instructions=scenario["instructions"],
     )
 
-    # 6. Génère la réponse finale via le LLM
+    # 6. Génération de la réponse finale via le LLM
     llm_response = generate_response(final_prompt)
 
     return {
@@ -84,24 +122,3 @@ def build_prompt(ecg_signal, retrieve_k=20, top_n=3):
             for node, score in reranked_results
         ],
     }
-
-
-if __name__ == "__main__":
-    import numpy as np
-
-    print("Test avec un signal ECG aléatoire (vérification du pipeline complet)...\n")
-    dummy_ecg = np.random.randn(1000, 12).astype(np.float32)
-
-    result = build_prompt(dummy_ecg)
-
-    print("=== DIAGNOSTIC ===")
-    print(result["diagnosis"])
-    print("\n=== QUESTION DE RECHERCHE ===")
-    print(result["search_query"])
-    print("\n=== SOURCES UTILISÉES ===")
-    for src in result["sources"]:
-        print(f"  - {src['document']} (page {src['page']}, score: {src['score']:.4f})")
-    print("\n=== PROMPT FINAL (envoyé au LLM) ===\n")
-    print(result["prompt"])
-    print("\n=== RÉPONSE DU LLM ===\n")
-    print(result["response"])

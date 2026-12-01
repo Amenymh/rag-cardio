@@ -9,3 +9,8 @@ models/*.pt
 models/*.pkl
 
 data/test_ecg/
+
+models/
+data_ptbxl/
+resultats_ptbxl/
+requirements_avant_wfdb.txt

@@ -2,6 +2,11 @@
 Module de détection d'ischémie à partir d'un signal ECG.
 Réutilise le modèle HuBERT-ECG (fine-tuné) + PCA + SVM entraînés
 dans le notebook Colab PFA_ECG.ipynb.
+
+Correction apportée :
+- "probability" reste la probabilité d'ischémie (colonne 1 de predict_proba).
+- "confidence" est ajouté : confiance dans la classe réellement prédite.
+  (Pour un ECG classé "Non-Ischémie", confidence = 1 - probabilité d'ischémie.)
 """
 
 import numpy as np
@@ -94,12 +99,18 @@ def predict_ischemia(ecg_signal):
     features_scaled = scaler.transform(features_pca)
 
     label = int(svm_model.predict(features_scaled)[0])
-    probability = float(svm_model.predict_proba(features_scaled)[0, 1])
+
+    # Probabilité d'ischémie (colonne de la classe 1)
+    probability_ischemia = float(svm_model.predict_proba(features_scaled)[0, 1])
+
+    # Confiance dans la classe réellement prédite
+    confidence = probability_ischemia if label == 1 else 1.0 - probability_ischemia
 
     return {
         "label": label,
         "label_text": "Ischémie" if label == 1 else "Non-Ischémie",
-        "probability": probability,
+        "probability": probability_ischemia,  # probabilité d'ischémie (inchangé)
+        "confidence": confidence,             # confiance dans la classe prédite (nouveau)
     }
 
 
@@ -112,3 +123,4 @@ if __name__ == "__main__":
     print("--- Résultat de la prédiction ---")
     print(f"Label : {result['label']} ({result['label_text']})")
     print(f"Probabilité d'ischémie : {result['probability']:.4f}")
+    print(f"Confiance dans la classe prédite : {result['confidence']:.4f}")
