@@ -16,6 +16,7 @@ Prérequis : pip install wfdb pandas
 import argparse
 import ast
 import os
+import random
 
 import numpy as np
 import pandas as pd
@@ -23,7 +24,7 @@ import wfdb
 
 import query_builder
 
-DB_NAME = "ptb-xl"      # nom de la base sur PhysioNet
+DB_NAME = "ptb-xl"            # nom de la base sur PhysioNet (wfdb ajoute lui-même la version)
 DATA_DIR = "data_ptbxl"       # dossier local (créé automatiquement)
 OUTPUT_DIR = "resultats_ptbxl"  # les résultats y sont enregistrés
 
@@ -67,6 +68,23 @@ def pick_examples(df):
     return [int(mi_ids[0]), int(normal_ids[0])]
 
 
+def categorize(df):
+    """Renvoie un dictionnaire catégorie -> identifiants du pli 10 (pli de test)."""
+    test_df = df[df["strat_fold"] == 10]
+
+    def has_mi(codes):
+        return any(code in MI_CODES and value >= 100 for code, value in codes.items())
+
+    def is_normal(codes):
+        return codes.get("NORM", 0) >= 100 and not has_mi(codes)
+
+    mi = [int(i) for i in test_df[test_df["codes"].apply(has_mi)].index]
+    norm = [int(i) for i in test_df[test_df["codes"].apply(is_normal)].index]
+    used = set(mi) | set(norm)
+    other = [int(i) for i in test_df.index if int(i) not in used]
+    return {"mi": mi, "norm": norm, "other": other}
+
+
 def load_signal(df, ecg_id):
     """Charge le signal à 100 Hz (1000 points x 12 dérivations)."""
     relative_path = df.loc[ecg_id, "filename_lr"]  # version à 100 Hz
@@ -104,6 +122,9 @@ def run_case(df, ecg_id):
     for src in result["sources"]:
         print(f"  - {src['document']} (page {src['page']}, score {src['score']:.4f})")
 
+    print("\n--- PROMPT ENVOYÉ AU MODÈLE DE LANGAGE ---\n")
+    print(result["prompt"])
+
     print("\n--- RÉPONSE GÉNÉRÉE ---\n")
     print(result["response"])
     print()
@@ -132,10 +153,29 @@ def main():
     parser = argparse.ArgumentParser(description="Test du pipeline sur PTB-XL")
     parser.add_argument("--ecg_id", type=int, nargs="*",
                         help="identifiants PTB-XL à tester (sinon : 1 infarctus + 1 normal)")
+    parser.add_argument("--list", choices=["mi", "norm", "other"],
+                        help="affiche des identifiants d'exemple (pli 10) pour cette catégorie, "
+                             "sans lancer le pipeline : mi = infarctus, norm = normal, other = autres")
+    parser.add_argument("--random", choices=["mi", "norm", "other"],
+                        help="teste un enregistrement tiré au hasard dans cette catégorie (pli 10)")
+    parser.add_argument("--seed", type=int, default=None,
+                        help="graine du tirage aléatoire (pour retrouver le même enregistrement)")
     args = parser.parse_args()
 
     df = load_metadata()
-    ids = args.ecg_id if args.ecg_id else pick_examples(df)
+
+    if args.list:
+        ids = categorize(df)[args.list]
+        print(f"{len(ids)} enregistrements dans la catégorie '{args.list}' (pli 10). Exemples :")
+        for ecg_id in ids[:15]:
+            print(f"  {ecg_id} : {df.loc[ecg_id, 'codes']}")
+        return
+
+    if args.random:
+        rng = random.Random(args.seed)
+        ids = [rng.choice(categorize(df)[args.random])]
+    else:
+        ids = args.ecg_id if args.ecg_id else pick_examples(df)
 
     for ecg_id in ids:
         if ecg_id not in df.index:
